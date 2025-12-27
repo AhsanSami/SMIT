@@ -1,0 +1,23 @@
+.no {
+  border: 1.5px dashed black;
+  padding: 10px;
+  font-style: italic;
+  font-size: large;
+  font-weight: 600;
+  background-color:bisque;
+
+}
+#yes {
+  border: 2px dotted black;
+  padding: 10px;
+  margin-top: 10px;
+  font-style: italic;
+  font-size: large;
+  font-weight: 600;
+  background-color:burlywood;
+}
+.mine {
+  /* color: aqua; */
+  font-size: x-large;
+  font-weight: bold;
+}
